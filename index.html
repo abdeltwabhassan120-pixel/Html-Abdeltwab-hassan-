@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تعريف عن نفسي - عبدالتواب حسن ابو بكر يوسف</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Tahoma, Arial;
+      background: linear-gradient(135deg,#4e73df,#1cc88a,#36b9cc);
+      background-size: 300% 300%;
+      animation: bgMove 12s infinite alternate;
+    }
+
+    @keyframes bgMove{
+      from{background-position:0 0;}
+      to{background-position:100% 100%;}
+    }
+
+    .container{
+      max-width:950px;
+      margin:50px auto;
+      background:#ffffff;
+      padding:28px;
+      border-radius:22px;
+      box-shadow:0 20px 45px rgba(0,0,0,.18);
+      line-height:1.9;
+    }
+
+    .ribbon{
+      height:7px;
+      width:100%;
+      background:linear-gradient(90deg,#4e73df,#1cc88a,#f6c23e,#e74a3b);
+      border-radius:12px 12px 0 0;
+    }
+
+    /* ⭐ صندوق الاسم — إطار ملون + تدرّج */
+    .name-box{
+      margin:18px 0 10px;
+      padding:3px;
+      border-radius:18px;
+      background:linear-gradient(135deg,#6a8bff,#1cc88a,#ffb347,#ff6b6b);
+      background-size: 200% 200%;
+      animation: borderMove 8s infinite alternate;
+    }
+
+    @keyframes borderMove{
+      from{background-position:0 0;}
+      to{background-position:100% 100%;}
+    }
+
+    .name-inner{
+      background:#ffffff;
+      border-radius:15px;
+      padding:16px 18px;
+      text-align:center;
+    }
+
+    .name-inner h1{
+      margin:0;
+      font-size:26px;
+      background:linear-gradient(135deg,#4e73df,#1cc88a,#36b9cc);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      font-weight:bold;
+    }
+
+    .subtitle{
+      text-align:center;
+      color:#555;
+      margin-top:6px;
+    }
+
+    .section{
+      margin-top:20px;
+      border-top:1px dashed #ddd;
+      padding-top:14px;
+    }
+
+    /* 🎨 عناوين الأقسام — تدرّج بارز */
+    h3{
+      display:inline-block;
+      padding:7px 14px;
+      border-radius:14px;
+      color:#fff;
+      font-size:15px;
+      margin:0 0 10px;
+      box-shadow:0 4px 12px rgba(0,0,0,.18);
+    }
+
+    .title-blue{background:linear-gradient(135deg,#4e73df,#6a8bff);}
+    .title-green{background:linear-gradient(135deg,#1cc88a,#4fd39b);}
+    .title-orange{background:linear-gradient(135deg,#f6c23e,#ffb347);}
+    .title-red{background:linear-gradient(135deg,#e74a3b,#ff6b6b);}
+
+    .badge{
+      display:inline-block;
+      padding:7px 12px;
+      margin:6px 6px 0 0;
+      border-radius:14px;
+      background:linear-gradient(135deg,#eef3ff,#dfe7ff);
+      border:1px solid #cfd8ff;
+    }
+
+    .info-item{margin:4px 0}
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="ribbon"></div>
+
+    <!-- ⭐ الاسم داخل إطار متدرّج بارز -->
+    <div class="name-box">
+      <div class="name-inner">
+        <h1>عبدالتواب حسن ابو بكر يوسف</h1>
+      </div>
+    </div>
+
+    <div class="subtitle">تعريف شخصي — مشروع مادة تصميم المواقع</div>
+
+    <div class="section">
+      <h3 class="title-blue">نبذة مختصرة</h3>
+      <p>
+        مشغل ومبرمج CNC في مركز بحوث وتطوير الفلزات — مهتم بمجال تكنولوجيا التعليم الرقمي
+        وتطوير المهارات التقنية والتسويق الإلكتروني.
+      </p>
+    </div>
+
+    <div class="section">
+      <h3 class="title-green">البيانات الشخصية</h3>
+      <div class="info-item">العمر: 28 سنة</div>
+      <div class="info-item">محل الإقامة: حلوان — التبين</div>
+      <div class="info-item">الوظيفة: مشغل ومبرمج CNC في مركز بحوث وتطوير الفلزات</div>
+      <div class="info-item">
+        رقم الهاتف:
+        <a href="tel:01153515118">01153515118</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3 class="title-orange">المؤهل الدراسي</h3>
+      <p>
+        كلية التربية — جامعة عين شمس<br>
+        قسم تكنولوجيا التعليم الرقمي<br>
+        الصف الثالث — الترم الثاني<br>
+        مادة تصميم المواقع<br>
+        تحت إشراف دكتور محمد عنتر
+      </p>
+    </div>
+
+    <div class="section">
+      <h3 class="title-red">الدورات و المهارات</h3>
+      <div>
+        <span class="badge">ICDL</span>
+        <span class="badge">تسويق إلكتروني</span>
+        <span class="badge">تنمية الموارد البشرية</span>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
